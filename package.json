@@ -1,0 +1,21 @@
+{
+  "name": "pokedexcli-ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "build": "npx tsc",
+    "start": "node dist/main.js",
+    "dev": "npx tsc && node dist/main.js",
+    "test": "vitest --run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.7"
+  }
+}
